@@ -39,7 +39,7 @@ class _FactScreenState extends State<FactScreen> {
     final displayName =
     (widget.userName != null && widget.userName!.trim().isNotEmpty)
         ? widget.userName!.trim()
-        : 'Lê Thị Cẩm Giang';
+        : 'Phạm Phú Trọng';
 
     return Scaffold(
       appBar: AppBar(
