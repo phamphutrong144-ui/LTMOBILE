@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "163001640652",
+    "firebase_url": "https://baithuchanh6-b426d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "baithuchanh6-b426d",
+    "storage_bucket": "baithuchanh6-b426d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163001640652:android:a72509ba8586714df10469",
+        "android_client_info": {
+          "package_name": "com.example.baithuchanh6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6G3zD6lx9GhiRWtrcezoDPqtqOLri7gQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
